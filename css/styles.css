@@ -1370,3 +1370,47 @@ code {
 
 /* Custom */
 
+/*
+ * Front page project features: a picture beside a short write-up, the
+ * picture switching sides from one project to the next. Stacked on phones.
+ */
+
+.home-feature {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin: 40px 0;
+}
+.home-feature h2 {
+  margin-top: 0;
+}
+.article-entry .home-feature-img img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+}
+.home-feature-img a {
+  display: block;
+  border-radius: 8px;
+}
+.home-feature-img a:hover img {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28);
+}
+@media (min-width: 768px) {
+  .home-feature {
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+  }
+  .home-features .home-feature:nth-child(even) {
+    flex-direction: row-reverse;
+  }
+  .home-feature-img {
+    flex: 0 0 42%;
+  }
+  .home-feature-body {
+    flex: 1 1 0;
+  }
+}
+
